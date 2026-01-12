@@ -1,0 +1,104 @@
+
+
+body{
+
+    background-color: beige;
+}
+.head{
+background-color:#362512;
+font-family: cursive;
+color: white;
+
+width: 70%;
+text-align: center;
+margin: 0px auto;
+line-height: 80px;
+
+}
+p{
+    height: 200px;
+font-family: cursive;
+font-size: 20px;
+text-align: center;
+background-color: #362512;
+width: 70%;
+height: 180px;
+margin: 0px auto;
+
+color: white;
+}
+
+#p1{
+    font-family: cursive;
+height: 100px;
+color: white;
+
+}
+
+.img1 {
+    border: 1px solid black;
+    border-radius: 5px;
+    margin: 10px;
+    display: block;
+    margin:  auto;
+    margin-bottom: 20px;
+    position: absolute;
+    top: 20px;
+    left: 80px;
+
+
+}
+.img2 {
+    border: 1px solid black;
+    border-radius: 5px;
+    margin: 10px;
+    display: flex;
+    margin:  auto;
+    margin-bottom: 20px;
+    position: absolute;
+    top: 20px;
+    right:  40px;
+
+
+}
+.img3{
+    border: 1px solid black;
+    border-radius: 5px;
+    margin: 10px;
+    display: flex;
+    margin:  auto;
+    margin-bottom: 20px;
+    position: absolute;
+    left: 45%;
+    top :40%; 
+
+
+}
+.contacto{
+font-family: cursive;
+color: black;
+position: absolute;
+bottom: 0%;
+left: 0%;
+text-align: center;
+
+width: 100%;
+height: 200px;
+background-color: #e6e4a2;
+
+
+}
+
+.contacto img:nth-child(1){
+    border: 1px solid black;
+
+}
+
+
+.contacto img:nth-child(2){
+padding-right: 50px;
+}
+
+  
+
+
